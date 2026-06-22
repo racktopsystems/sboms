@@ -1,0 +1,4722 @@
+{
+  "spdxVersion": "SPDX-2.3",
+  "dataLicense": "CC0-1.0",
+  "SPDXID": "SPDXRef-DOCUMENT",
+  "name": "SHIELD",
+  "documentNamespace": "https://example.org/spdx/SHIELD/1.0",
+  "packages": [
+    {
+      "SPDXID": "SPDXRef-glibc-2.34-100.el9_4.12",
+      "name": "glibc",
+      "versionInfo": "2.34-100.el9_4.12",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "LicenseRef-LGPLv2 AND LicenseRef-LGPLv2-with-exceptions AND LicenseRef-GPLv2 AND LicenseRef-GPLv2-with-exceptions AND LicenseRef-BSD AND LicenseRef-Inner-Net AND LicenseRef-ISC AND LicenseRef-Public-Domain AND LicenseRef-GFDL",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=third-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=true"
+        }
+      ],
+      "supplier": "Organization: Red Hat, Inc.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PERSISTENT-ID",
+          "referenceType": "sha256",
+          "referenceLocator": "8ec0f88abb74db2dee655e24c8a836ffd28aaf94e7b52d5f80bf00d847f51a9d"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "https://access.cdn.redhat.com/content/origin/rpms/glibc/2.34/100.el9_4.12/fd431d51/glibc-2.34-100.el9_4.12.x86_64.rpm"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:rpm/glibc@2.34-100.el9_4.12?arch=x86_64&upstream=glibc-2.34-100.el9_4.12.src.rpm"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-encrypted-boot-1.1.0-55",
+      "name": "encrypted-boot",
+      "versionInfo": "1.1.0-55",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "LicenseRef-Commercial-EULA",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=first-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=false"
+        }
+      ],
+      "supplier": "Organization: RackTop Systems",
+      "externalRefs": [
+        {
+          "referenceCategory": "PERSISTENT-ID",
+          "referenceType": "sha256",
+          "referenceLocator": "274e7b31c759a680efc3a76d787cb787982b103b4a245eed1077190d2f4d7022"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "https://store.racktop.io/repository/racktop-rpms/9/os/x86_64/encrypted-boot-1.1.0_rel.55-1.el9.x86_64.rpm"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:rpm/racktop/encrypted-boot@1.1.0_rel.55-1.el9.x86_64"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-shieldadm-1.0.0-10.el9",
+      "name": "shieldadm",
+      "versionInfo": "1.0.0-10.el9",
+      "description": "",
+      "filesAnalyzed": true,
+      "licenseDeclared": "LicenseRef-Commercial-EULA",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=first-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=false"
+        }
+      ],
+      "supplier": "Organization: RackTop Systems",
+      "externalRefs": [
+        {
+          "referenceCategory": "PERSISTENT-ID",
+          "referenceType": "sha256",
+          "referenceLocator": "a897ffac67d5196b92dc5c30bf8be6a4ba5b4258df0cb03c257830e3b70bb157"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "https://store.racktop.io/repository/racktop-rpms/9/os/x86_64/shieldadm-1.0.0-10.el9.x86_64.rpm"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:rpm/racktop/shieldadm@1.0.0-10.el9.x86_64"
+        }
+      ],
+      "hasFiles": true,
+      "files": [
+        {
+          "fileName": "/usr/racktop/sbin/shieldadm",
+          "checksums": [
+            {
+              "algorithm": "SHA256",
+              "checksumValue": "d34f48beb2837ae16659db293c0ce4c77163792860309884097ed51ff9c1bdc7"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-gcc-11.5.0-11.el9",
+      "name": "gcc",
+      "versionInfo": "11.5.0-11.el9",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "GPL-2.0-only AND LGPL-2.1+ AND GPL-3.0-linking-exception AND LicenseRef-BSD",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=third-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=true"
+        }
+      ],
+      "supplier": "Organization: Red Hat, Inc.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PERSISTENT-ID",
+          "referenceType": "sha256",
+          "referenceLocator": "9d6a29987112382e29640de757c7d6360b5742e8bded1696b335b5e98898acb9"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "https://access.cdn.redhat.com/content/origin/rpms/gcc/11.5.0/11.el9/fd431d51/gcc-11.5.0-11.el9.x86_64.rpm"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:rpm/redhat/gcc@11.5.0-11.el9?arch=x86_64&distro=rhel-9.5&upstream=gcc-11.5.0-11.el9.src.rpm"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-coreutils-8.32-35.el9",
+      "name": "coreutils",
+      "versionInfo": "8.32-35.el9",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "GPL-3.0",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=third-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=true"
+        }
+      ],
+      "supplier": "Organization: Red Hat, Inc.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PERSISTENT-ID",
+          "referenceType": "sha256",
+          "referenceLocator": "904166c6b2ccc378aeb698dc481e68d2cc680b0fabd4431cd086f7001d7c310b"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "https://access.cdn.redhat.com/content/origin/rpms/coreutils-single/8.32/36.el9/fd431d51/coreutils-single-8.32-36.el9.x86_64.rpm"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:rpm/coreutils@8.32-35.el9?arch=x86_64&upstream=coreutils-8.32-35.el9.src.rpm"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-coreutils-single-8.32-36.el9",
+      "name": "coreutils-single",
+      "versionInfo": "8.32-36.el9",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "GPL-3.0",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=third-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=true"
+        }
+      ],
+      "supplier": "Organization: Red Hat, Inc.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PERSISTENT-ID",
+          "referenceType": "sha256",
+          "referenceLocator": "904166c6b2ccc378aeb698dc481e68d2cc680b0fabd4431cd086f7001d7c310b"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "https://access.cdn.redhat.com/content/origin/rpms/coreutils-single/8.32/36.el9/fd431d51/coreutils-single-8.32-36.el9.x86_64.rpm"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:rpm/redhat/coreutils-single@8.32-36.el9?arch=x86_64&distro=rhel-9.5&upstream=coreutils-8.32-36.el9.src.rpm"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-golang-race-1.25.3-1.el9_7",
+      "name": "golang-race",
+      "versionInfo": "1.25.3-1.el9_7",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "BSD-3-Clause AND LicenseRef-Public-Domain",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=third-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=true"
+        }
+      ],
+      "supplier": "Organization: Red Hat, Inc.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PERSISTENT-ID",
+          "referenceType": "sha256",
+          "referenceLocator": "b66b498bd78cd4e7595a64149634440610c3757e366f15d79e4488b93664b2df"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "https://access.cdn.redhat.com/content/origin/rpms/golang-race/1.25.3/1.el9_7/fd431d51/golang-race-1.25.3-1.el9_7.x86_64.rpm"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:rpm/redhat/golang-race@1.25.3-1.el9_7?arch=x86_64&distro=rhel-9.5&upstream=golang-1.25.3-1.el9_7.src.rpm"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-golang-src-1.25.3-1.el9_7",
+      "name": "golang-src",
+      "versionInfo": "1.25.3-1.el9_7",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "BSD-3-Clause AND LicenseRef-Public-Domain",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=third-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=true"
+        }
+      ],
+      "supplier": "Organization: Red Hat, Inc.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PERSISTENT-ID",
+          "referenceType": "sha256",
+          "referenceLocator": "662aa18653693cdfc25633dcb5ca0e0b5f9f9a9e3bf749387bdf975cd4694c29"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "https://access.cdn.redhat.com/content/origin/rpms/golang-src/1.25.3/1.el9_7/fd431d51/golang-src-1.25.3-1.el9_7.noarch.rpm"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:rpm/redhat/golang-src@1.25.3-1.el9_7?arch=noarch&distro=rhel-9.5&upstream=golang-1.25.3-1.el9_7.src.rpm"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-golang-1.25.3-1.el9_7",
+      "name": "golang",
+      "versionInfo": "1.25.3-1.el9_7",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "BSD-3-Clause AND LicenseRef-Public-Domain",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=third-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=true"
+        }
+      ],
+      "supplier": "Organization: Red Hat, Inc.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PERSISTENT-ID",
+          "referenceType": "sha256",
+          "referenceLocator": "3d3e9e1af48e8eaec687d297cce493172c345a4d5c2b311fd856e21c6624a586"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "https://access.cdn.redhat.com/content/origin/rpms/golang/1.25.3/1.el9_7/fd431d51/golang-1.25.3-1.el9_7.x86_64.rpm"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:rpm/redhat/golang@1.25.3-1.el9_7?arch=x86_64&distro=rhel-9.5&upstream=golang-1.25.3-1.el9_7.src.rpm"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-golang-bin-1.25.3-1.el9_7",
+      "name": "golang-bin",
+      "versionInfo": "1.25.3-1.el9_7",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "BSD-3-Clause AND LicenseRef-Public-Domain",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=third-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=true"
+        }
+      ],
+      "supplier": "Organization: Red Hat, Inc.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PERSISTENT-ID",
+          "referenceType": "sha256",
+          "referenceLocator": "060fe05a2bf0fde30457fbedc53febeb838b50eed29a6a49431c831b1b9b851f"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "https://access.cdn.redhat.com/content/origin/rpms/golang-bin/1.25.3/1.el9_7/fd431d51/golang-bin-1.25.3-1.el9_7.x86_64.rpm"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:rpm/redhat/golang-bin@1.25.3-1.el9_7?arch=x86_64&distro=rhel-9.5&upstream=golang-1.25.3-1.el9_7.src.rpm"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-openssl-1:3.0.7-29.el9_4.2",
+      "name": "openssl",
+      "versionInfo": "1:3.0.7-29.el9_4.2",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "LicenseRef-ASL-2.0",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=third-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=true"
+        }
+      ],
+      "supplier": "Organization: Red Hat, Inc.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PERSISTENT-ID",
+          "referenceType": "sha256",
+          "referenceLocator": "299f955adf8127e71a60518740e5714a41eea13c59d97a4231d6cd2f6e0f03b2"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "https://access.cdn.redhat.com/content/origin/rpms/openssl/3.0.7/29.el9_4.2/fd431d51/openssl-3.0.7-29.el9_4.2.x86_64.rpm"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:rpm/openssl@3.0.7-29.el9_4.2?arch=x86_64&epoch=1&upstream=openssl-3.0.7-29.el9_4.2.src.rpm"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-openssl-devel-1:3.5.1-4.el9_7",
+      "name": "openssl-devel",
+      "versionInfo": "1:3.5.1-4.el9_7",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "Apache-2.0",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=third-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=true"
+        }
+      ],
+      "supplier": "Organization: Red Hat, Inc.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PERSISTENT-ID",
+          "referenceType": "sha256",
+          "referenceLocator": "3aeba34c9a9c3313b16166111a1dfe61a29ffaff671bb8f0be95eb0e2dede860"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "https://access.cdn.redhat.com/content/origin/rpms/openssl-devel/3.5.1/4.el9_7/fd431d51/openssl-devel-3.5.1-4.el9_7.x86_64.rpm"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:rpm/redhat/openssl-devel@3.5.1-4.el9_7?arch=x86_64&distro=rhel-9.5&epoch=1&upstream=openssl-3.5.1-4.el9_7.src.rpm"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-openssl-fips-provider-1:3.0.7-2.el9",
+      "name": "openssl-fips-provider",
+      "versionInfo": "1:3.0.7-2.el9",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "LicenseRef-ASL-2.0",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=third-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=true"
+        }
+      ],
+      "supplier": "Organization: Red Hat, Inc.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PERSISTENT-ID",
+          "referenceType": "sha256",
+          "referenceLocator": "abe042c8c0892d6e03957df1283aaaf5f3da4106fd91f7946109cc783bd63fe8"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "https://access.cdn.redhat.com/content/origin/rpms/openssl-fips-provider/3.0.7/2.el9/fd431d51/openssl-fips-provider-3.0.7-2.el9.x86_64.rpm"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:rpm/openssl-fips-provider@3.0.7-2.el9?arch=x86_64&upstream=openssl-fips-provider-3.0.7-2.el9.src.rpm"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-openssl-libs-1:3.0.7-29.el9_4.2",
+      "name": "openssl-libs",
+      "versionInfo": "1:3.0.7-29.el9_4.2",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "LicenseRef-ASL-2.0",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=third-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=true"
+        }
+      ],
+      "supplier": "Organization: Red Hat, Inc.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PERSISTENT-ID",
+          "referenceType": "sha256",
+          "referenceLocator": "4a20c4b6151f619103fd294e5ff9210ba2520dabe9622687472ee5b741879b84"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "https://access.cdn.redhat.com/content/origin/rpms/openssl-libs/3.0.7/29.el9_4.2/fd431d51/openssl-libs-3.0.7-29.el9_4.2.x86_64.rpm"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:rpm/openssl-libs@3.0.7-29.el9_4.2?arch=x86_64&epoch=1&upstream=openssl-3.0.7-29.el9_4.2.src.rpm"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-illumos-unspecified",
+      "name": "illumos",
+      "versionInfo": "unspecified",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "CDDL-1.0 AND BSD-2-Clause-Patent",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=third-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=true"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "PERSISTENT-ID",
+          "referenceType": "git-commit",
+          "referenceLocator": "c9301135f8b1b14b806b0a859494a1def8f1aedb"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "https://github.com/illumos/illumos-gate"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-binutils-2.35.2-54.el9",
+      "name": "binutils",
+      "versionInfo": "2.35.2-54.el9",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "GPL-2.0-only AND BSD-2-Clause-Patent AND LicenseRef-Multiple-Unknown",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=third-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=false"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "https://www.gnu.org/software/binutils"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:rpm/rocky/binutils@2.35.2-54.el9"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-go.racktop.io/bsr-UNKNOWN",
+      "name": "go.racktop.io/bsr",
+      "versionInfo": "UNKNOWN",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "LicenseRef-Commercial-EULA",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=first-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=false"
+        }
+      ],
+      "supplier": "Organization: RackTop Systems",
+      "externalRefs": [
+        {
+          "referenceCategory": "PERSISTENT-ID",
+          "referenceType": "git-commit",
+          "referenceLocator": "3c65faee3878e852e4abd62ab5dae77ffffd20b5"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "ssh://stash.racktopsystems.com/bsros/platform.git"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/go.racktop.io/bsr"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-stdlib-go1.25.3",
+      "name": "stdlib",
+      "versionInfo": "go1.25.3",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "BSD-3-Clause",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=third-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=false"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "https://go.dev/dl/"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/stdlib@1.25.3"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-github.com/BurntSushi/toml-v1.5.0",
+      "name": "github.com/BurntSushi/toml",
+      "versionInfo": "v1.5.0",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "MIT",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=third-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=false"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "https://github.com/BurntSushi/toml"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/BurntSushi/toml@v1.5.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-github.com/beorn7/perks-v1.0.1",
+      "name": "github.com/beorn7/perks",
+      "versionInfo": "v1.0.1",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "MIT",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=third-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=false"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "https://github.com/beorn7/perks"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/beorn7/perks@v1.0.1"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-github.com/cenkalti/backoff/v4-v4.3.0",
+      "name": "github.com/cenkalti/backoff/v4",
+      "versionInfo": "v4.3.0",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "MIT",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=third-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=false"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "https://github.com/cenkalti/backoff"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/cenkalti/backoff/v4@v4.3.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-github.com/cespare/xxhash/v2-v2.3.0",
+      "name": "github.com/cespare/xxhash/v2",
+      "versionInfo": "v2.3.0",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "MIT",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=third-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=false"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "https://github.com/cespare/xxhash"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/cespare/xxhash/v2@v2.3.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-github.com/coreos/go-semver-v0.3.1",
+      "name": "github.com/coreos/go-semver",
+      "versionInfo": "v0.3.1",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "Apache-2.0",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=third-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=false"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "https://github.com/coreos/go-semver"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/coreos/go-semver@v0.3.1"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-github.com/coreos/go-systemd/v22-v22.5.0",
+      "name": "github.com/coreos/go-systemd/v22",
+      "versionInfo": "v22.5.0",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "Apache-2.0",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=third-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=false"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "https://github.com/coreos/go-systemd"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/coreos/go-systemd/v22@v22.5.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-github.com/cpuguy83/go-md2man/v2-v2.0.6",
+      "name": "github.com/cpuguy83/go-md2man/v2",
+      "versionInfo": "v2.0.6",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "MIT",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=third-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=false"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "https://github.com/cpuguy83/go-md2man"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/cpuguy83/go-md2man/v2@v2.0.6"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-github.com/diskfs/go-diskfs-v1.6.0",
+      "name": "github.com/diskfs/go-diskfs",
+      "versionInfo": "v1.6.0",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "MIT",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=third-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=false"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "https://github.com/diskfs/go-diskfs"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/diskfs/go-diskfs@v1.6.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-github.com/djherbis/times-v1.6.0",
+      "name": "github.com/djherbis/times",
+      "versionInfo": "v1.6.0",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "MIT",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=third-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=false"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "https://github.com/djherbis/times"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/djherbis/times@v1.6.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-github.com/dustin/go-humanize-v1.0.1",
+      "name": "github.com/dustin/go-humanize",
+      "versionInfo": "v1.0.1",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "MIT",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=third-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=false"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "https://github.com/dustin/go-humanize"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/dustin/go-humanize@v1.0.1"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-github.com/elliotwutingfeng/asciiset-v0.0.0-20230602022725-51bbb787efab",
+      "name": "github.com/elliotwutingfeng/asciiset",
+      "versionInfo": "v0.0.0-20230602022725-51bbb787efab",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "BSD-3-Clause",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=third-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=false"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "https://github.com/elliotwutingfeng/asciiset"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/elliotwutingfeng/asciiset@v0.0.0-20230602022725-51bbb787efab"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-github.com/go-logr/logr-v1.4.2",
+      "name": "github.com/go-logr/logr",
+      "versionInfo": "v1.4.2",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "Apache-2.0",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=third-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=false"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "https://github.com/go-logr/logr"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/go-logr/logr@v1.4.2"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-github.com/go-logr/stdr-v1.2.2",
+      "name": "github.com/go-logr/stdr",
+      "versionInfo": "v1.2.2",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "Apache-2.0",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=third-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=false"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "https://github.com/go-logr/stdr"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/go-logr/stdr@v1.2.2"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-github.com/gogo/protobuf-v1.3.2",
+      "name": "github.com/gogo/protobuf",
+      "versionInfo": "v1.3.2",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "BSD-3-Clause",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=third-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=false"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "https://github.com/gogo/protobuf"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/gogo/protobuf@v1.3.2"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-github.com/golang-jwt/jwt/v4-v4.5.2",
+      "name": "github.com/golang-jwt/jwt/v4",
+      "versionInfo": "v4.5.2",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "MIT",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=third-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=false"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "https://github.com/golang-jwt/jwt"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/golang-jwt/jwt/v4@v4.5.2"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-github.com/golang/protobuf-v1.5.4",
+      "name": "github.com/golang/protobuf",
+      "versionInfo": "v1.5.4",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "BSD-3-Clause",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=third-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=false"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "https://github.com/golang/protobuf"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/golang/protobuf@v1.5.4"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-github.com/golang/snappy-v1.0.0",
+      "name": "github.com/golang/snappy",
+      "versionInfo": "v1.0.0",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "BSD-3-Clause",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=third-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=false"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "https://github.com/golang/snappy"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/golang/snappy@v1.0.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-github.com/google/btree-v1.1.3",
+      "name": "github.com/google/btree",
+      "versionInfo": "v1.1.3",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "Apache-2.0",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=third-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=false"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "https://github.com/google/btree"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/google/btree@v1.1.3"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-github.com/google/uuid-v1.6.0",
+      "name": "github.com/google/uuid",
+      "versionInfo": "v1.6.0",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "BSD-3-Clause",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=third-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=false"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "https://github.com/google/uuid"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/google/uuid@v1.6.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-github.com/gookit/color-v1.5.4",
+      "name": "github.com/gookit/color",
+      "versionInfo": "v1.5.4",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "MIT",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=third-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=false"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "https://github.com/gookit/color"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/gookit/color@v1.5.4"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-github.com/gorilla/websocket-v1.5.4-0.20250319132907-e064f32e3674",
+      "name": "github.com/gorilla/websocket",
+      "versionInfo": "v1.5.4-0.20250319132907-e064f32e3674",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "BSD-2-Clause",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=third-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=false"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "https://github.com/gorilla/websocket"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/gorilla/websocket@v1.5.4-0.20250319132907-e064f32e3674"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-github.com/grpc-ecosystem/go-grpc-middleware-v1.3.0",
+      "name": "github.com/grpc-ecosystem/go-grpc-middleware",
+      "versionInfo": "v1.3.0",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "Apache-2.0",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=third-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=false"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "https://github.com/grpc-ecosystem/go-grpc-middleware"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/grpc-ecosystem/go-grpc-middleware@v1.3.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-github.com/grpc-ecosystem/go-grpc-prometheus-v1.2.0",
+      "name": "github.com/grpc-ecosystem/go-grpc-prometheus",
+      "versionInfo": "v1.2.0",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "Apache-2.0",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=third-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=false"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "https://github.com/grpc-ecosystem/go-grpc-prometheus"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/grpc-ecosystem/go-grpc-prometheus@v1.2.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-github.com/grpc-ecosystem/grpc-gateway-v1.16.0",
+      "name": "github.com/grpc-ecosystem/grpc-gateway",
+      "versionInfo": "v1.16.0",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "BSD-3-Clause",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=third-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=false"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "https://github.com/grpc-ecosystem/grpc-gateway"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/grpc-ecosystem/grpc-gateway@v1.16.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-github.com/grpc-ecosystem/grpc-gateway/v2-v2.20.0",
+      "name": "github.com/grpc-ecosystem/grpc-gateway/v2",
+      "versionInfo": "v2.20.0",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "BSD-3-Clause",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=third-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=false"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "https://github.com/grpc-ecosystem/grpc-gateway"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/grpc-ecosystem/grpc-gateway/v2@v2.20.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-github.com/jonboulle/clockwork-v0.2.2",
+      "name": "github.com/jonboulle/clockwork",
+      "versionInfo": "v0.2.2",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "Apache-2.0",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=third-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=false"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "https://github.com/jonboulle/clockwork"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/jonboulle/clockwork@v0.2.2"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-github.com/json-iterator/go-v1.1.12",
+      "name": "github.com/json-iterator/go",
+      "versionInfo": "v1.1.12",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "MIT",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=third-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=false"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "https://github.com/json-iterator/go"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/json-iterator/go@v1.1.12"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-github.com/klauspost/compress-v1.18.0",
+      "name": "github.com/klauspost/compress",
+      "versionInfo": "v1.18.0",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "Apache-2.0",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=third-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=false"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "https://github.com/klauspost/compress"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/klauspost/compress@v1.18.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-github.com/labstack/echo/v4-v4.13.4",
+      "name": "github.com/labstack/echo/v4",
+      "versionInfo": "v4.13.4",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "MIT",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=third-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=false"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "https://github.com/labstack/echo"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/labstack/echo/v4@v4.13.4"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-github.com/labstack/gommon-v0.4.2",
+      "name": "github.com/labstack/gommon",
+      "versionInfo": "v0.4.2",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "MIT",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=third-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=false"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "https://github.com/labstack/gommon"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/labstack/gommon@v0.4.2"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-github.com/mattn/go-colorable-v0.1.14",
+      "name": "github.com/mattn/go-colorable",
+      "versionInfo": "v0.1.14",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "MIT",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=third-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=false"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "https://github.com/mattn/go-colorable"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/mattn/go-colorable@v0.1.14"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-github.com/mattn/go-isatty-v0.0.20",
+      "name": "github.com/mattn/go-isatty",
+      "versionInfo": "v0.0.20",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "MIT",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=third-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=false"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "https://github.com/mattn/go-isatty"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/mattn/go-isatty@v0.0.20"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-github.com/mattn/go-sqlite3-v1.14.28",
+      "name": "github.com/mattn/go-sqlite3",
+      "versionInfo": "v1.14.28",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "MIT",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=third-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=false"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "https://github.com/mattn/go-sqlite3"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/mattn/go-sqlite3@v1.14.28"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-github.com/modern-go/concurrent-v0.0.0-20180306012644-bacd9c7ef1dd",
+      "name": "github.com/modern-go/concurrent",
+      "versionInfo": "v0.0.0-20180306012644-bacd9c7ef1dd",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "Apache-2.0",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=third-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=false"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "https://github.com/modern-go/concurrent"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/modern-go/concurrent@v0.0.0-20180306012644-bacd9c7ef1dd"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-github.com/modern-go/reflect2-v1.0.2",
+      "name": "github.com/modern-go/reflect2",
+      "versionInfo": "v1.0.2",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "Apache-2.0",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=third-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=false"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "https://github.com/modern-go/reflect2"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/modern-go/reflect2@v1.0.2"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-github.com/munnerz/goautoneg-v0.0.0-20191010083416-a7dc8b61c822",
+      "name": "github.com/munnerz/goautoneg",
+      "versionInfo": "v0.0.0-20191010083416-a7dc8b61c822",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "BSD-3-Clause",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=third-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=false"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "https://github.com/munnerz/goautoneg"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/munnerz/goautoneg@v0.0.0-20191010083416-a7dc8b61c822"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-github.com/pierrec/lz4/v4-v4.1.22",
+      "name": "github.com/pierrec/lz4/v4",
+      "versionInfo": "v4.1.22",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "BSD-3-Clause",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=third-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=false"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "https://github.com/pierrec/lz4"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/pierrec/lz4/v4@v4.1.22"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-github.com/pkg/xattr-v0.4.12",
+      "name": "github.com/pkg/xattr",
+      "versionInfo": "v0.4.12",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "BSD-2-Clause",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=third-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=false"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "https://github.com/pkg/xattr"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/pkg/xattr@v0.4.12"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-github.com/prometheus/client_golang-v1.22.0",
+      "name": "github.com/prometheus/client_golang",
+      "versionInfo": "v1.22.0",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "Apache-2.0",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=third-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=false"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "https://github.com/prometheus/client_golang"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/prometheus/client_golang@v1.22.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-github.com/prometheus/client_model-v0.6.2",
+      "name": "github.com/prometheus/client_model",
+      "versionInfo": "v0.6.2",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "Apache-2.0",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=third-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=false"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "https://github.com/prometheus/client_model"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/prometheus/client_model@v0.6.2"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-github.com/prometheus/common-v0.63.0",
+      "name": "github.com/prometheus/common",
+      "versionInfo": "v0.63.0",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "Apache-2.0",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=third-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=false"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "https://github.com/prometheus/common"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/prometheus/common@v0.63.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-github.com/prometheus/procfs-v0.16.1",
+      "name": "github.com/prometheus/procfs",
+      "versionInfo": "v0.16.1",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "Apache-2.0",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=third-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=false"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "https://github.com/prometheus/procfs"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/prometheus/procfs@v0.16.1"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-github.com/racktopsystems/msgpack/v4-v4.3.13",
+      "name": "github.com/racktopsystems/msgpack/v4",
+      "versionInfo": "v4.3.13",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "BSD-2-Clause",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=first-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=false"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "https://github.com/racktopsystems/msgpack"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/racktopsystems/msgpack/v4@v4.3.13"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-github.com/rs/zerolog-v1.33.0",
+      "name": "github.com/rs/zerolog",
+      "versionInfo": "v1.33.0",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "MIT",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=third-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=false"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "https://github.com/rs/zerolog"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/rs/zerolog@v1.33.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-github.com/russross/blackfriday/v2-v2.1.0",
+      "name": "github.com/russross/blackfriday/v2",
+      "versionInfo": "v2.1.0",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "BSD-2-Clause",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=third-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=false"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "https://github.com/russross/blackfriday"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/russross/blackfriday/v2@v2.1.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-github.com/sirupsen/logrus-v1.9.4-0.20230606125235-dd1b4c2e81af",
+      "name": "github.com/sirupsen/logrus",
+      "versionInfo": "v1.9.4-0.20230606125235-dd1b4c2e81af",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "MIT",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=third-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=false"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "https://github.com/sirupsen/logrus"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/sirupsen/logrus@v1.9.4-0.20230606125235-dd1b4c2e81af"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-github.com/soheilhy/cmux-v0.1.5",
+      "name": "github.com/soheilhy/cmux",
+      "versionInfo": "v0.1.5",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "Apache-2.0",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=third-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=false"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "https://github.com/soheilhy/cmux"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/soheilhy/cmux@v0.1.5"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-github.com/spf13/pflag-v1.0.6",
+      "name": "github.com/spf13/pflag",
+      "versionInfo": "v1.0.6",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "BSD-3-Clause",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=third-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=false"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "https://github.com/spf13/pflag"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/spf13/pflag@v1.0.6"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-github.com/tidwall/gjson-v1.18.0",
+      "name": "github.com/tidwall/gjson",
+      "versionInfo": "v1.18.0",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "MIT",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=third-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=false"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "https://github.com/tidwall/gjson"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/tidwall/gjson@v1.18.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-github.com/tidwall/match-v1.1.1",
+      "name": "github.com/tidwall/match",
+      "versionInfo": "v1.1.1",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "MIT",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=third-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=false"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "https://github.com/tidwall/match"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/tidwall/match@v1.1.1"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-github.com/tidwall/pretty-v1.2.1",
+      "name": "github.com/tidwall/pretty",
+      "versionInfo": "v1.2.1",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "MIT",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=third-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=false"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "https://github.com/tidwall/pretty"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/tidwall/pretty@v1.2.1"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-github.com/tmc/grpc-websocket-proxy-v0.0.0-20220101234140-673ab2c3ae75",
+      "name": "github.com/tmc/grpc-websocket-proxy",
+      "versionInfo": "v0.0.0-20220101234140-673ab2c3ae75",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "MIT",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=third-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=false"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "https://github.com/tmc/grpc-websocket-proxy"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/tmc/grpc-websocket-proxy@v0.0.0-20220101234140-673ab2c3ae75"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-github.com/ulikunitz/xz-v0.5.15",
+      "name": "github.com/ulikunitz/xz",
+      "versionInfo": "v0.5.15",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "BSD-2-Clause",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=third-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=false"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "https://github.com/ulikunitz/xz"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/ulikunitz/xz@v0.5.15"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-github.com/urfave/cli/v2-v2.27.6",
+      "name": "github.com/urfave/cli/v2",
+      "versionInfo": "v2.27.6",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "MIT",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=third-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=false"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "https://github.com/urfave/cli"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/urfave/cli/v2@v2.27.6"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-github.com/valyala/bytebufferpool-v1.0.0",
+      "name": "github.com/valyala/bytebufferpool",
+      "versionInfo": "v1.0.0",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "MIT",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=third-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=false"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "https://github.com/valyala/bytebufferpool"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/valyala/bytebufferpool@v1.0.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-github.com/valyala/fasttemplate-v1.2.2",
+      "name": "github.com/valyala/fasttemplate",
+      "versionInfo": "v1.2.2",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "MIT",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=third-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=false"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "https://github.com/valyala/fasttemplate"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/valyala/fasttemplate@v1.2.2"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-github.com/vmihailenco/tagparser-v0.1.2",
+      "name": "github.com/vmihailenco/tagparser",
+      "versionInfo": "v0.1.2",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "BSD-2-Clause",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=third-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=false"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "https://github.com/vmihailenco/tagparser"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/vmihailenco/tagparser@v0.1.2"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-github.com/xiang90/probing-v0.0.0-20190116061207-43a291ad63a2",
+      "name": "github.com/xiang90/probing",
+      "versionInfo": "v0.0.0-20190116061207-43a291ad63a2",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "MIT",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=third-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=false"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "https://github.com/xiang90/probing"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/xiang90/probing@v0.0.0-20190116061207-43a291ad63a2"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-github.com/xo/terminfo-v0.0.0-20220910002029-abceb7e1c41e",
+      "name": "github.com/xo/terminfo",
+      "versionInfo": "v0.0.0-20220910002029-abceb7e1c41e",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "MIT",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=third-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=false"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "https://github.com/xo/terminfo"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/xo/terminfo@v0.0.0-20220910002029-abceb7e1c41e"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-github.com/xrash/smetrics-v0.0.0-20240521201337-686a1a2994c1",
+      "name": "github.com/xrash/smetrics",
+      "versionInfo": "v0.0.0-20240521201337-686a1a2994c1",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "MIT",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=third-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=false"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "https://github.com/xrash/smetrics"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/xrash/smetrics@v0.0.0-20240521201337-686a1a2994c1"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-go.etcd.io/bbolt-v1.3.11",
+      "name": "go.etcd.io/bbolt",
+      "versionInfo": "v1.3.11",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "MIT",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=third-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=false"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "https://github.com/etcd-io/bbolt"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/go.etcd.io/bbolt@v1.3.11"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-go.etcd.io/etcd/api/v3-v3.5.12",
+      "name": "go.etcd.io/etcd/api/v3",
+      "versionInfo": "v3.5.12",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "Apache-2.0",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=third-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=false"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "https://github.com/etcd-io/etcd"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/go.etcd.io/etcd/api/v3@v3.5.12"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-go.etcd.io/etcd/client/pkg/v3-v3.5.12",
+      "name": "go.etcd.io/etcd/client/pkg/v3",
+      "versionInfo": "v3.5.12",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "Apache-2.0",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=third-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=false"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "https://github.com/etcd-io/etcd"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/go.etcd.io/etcd/client/pkg/v3@v3.5.12"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-go.etcd.io/etcd/client/v2-v2.305.12",
+      "name": "go.etcd.io/etcd/client/v2",
+      "versionInfo": "v2.305.12",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "Apache-2.0",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=third-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=false"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "https://github.com/etcd-io/etcd"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/go.etcd.io/etcd/client/v2@v2.305.12"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-go.etcd.io/etcd/client/v3-v3.5.12",
+      "name": "go.etcd.io/etcd/client/v3",
+      "versionInfo": "v3.5.12",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "Apache-2.0",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=third-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=false"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "https://github.com/etcd-io/etcd"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/go.etcd.io/etcd/client/v3@v3.5.12"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-go.etcd.io/etcd/pkg/v3-v3.5.12",
+      "name": "go.etcd.io/etcd/pkg/v3",
+      "versionInfo": "v3.5.12",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "Apache-2.0",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=third-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=false"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "https://github.com/etcd-io/etcd"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/go.etcd.io/etcd/pkg/v3@v3.5.12"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-go.etcd.io/etcd/raft/v3-v3.5.12",
+      "name": "go.etcd.io/etcd/raft/v3",
+      "versionInfo": "v3.5.12",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "Apache-2.0",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=third-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=false"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "https://github.com/etcd-io/etcd"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/go.etcd.io/etcd/raft/v3@v3.5.12"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-go.etcd.io/etcd/server/v3-v3.5.12",
+      "name": "go.etcd.io/etcd/server/v3",
+      "versionInfo": "v3.5.12",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "Apache-2.0",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=third-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=false"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "https://github.com/etcd-io/etcd"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/go.etcd.io/etcd/server/v3@v3.5.12"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-go.nanomsg.org/mangos/v3-v3.4.2",
+      "name": "go.nanomsg.org/mangos/v3",
+      "versionInfo": "v3.4.2",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "Apache-2.0",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=third-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=false"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "https://github.com/nanomsg/mangos"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/go.nanomsg.org/mangos/v3@v3.4.2"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-go.opentelemetry.io/auto/sdk-v1.1.0",
+      "name": "go.opentelemetry.io/auto/sdk",
+      "versionInfo": "v1.1.0",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "Apache-2.0",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=third-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=false"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "https://github.com/open-telemetry/opentelemetry-go-instrumentation"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/go.opentelemetry.io/auto/sdk@v1.1.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-go.opentelemetry.io/contrib/instrumentation/google.golang.org/grpc/otelgrpc-v0.60.0",
+      "name": "go.opentelemetry.io/contrib/instrumentation/google.golang.org/grpc/otelgrpc",
+      "versionInfo": "v0.60.0",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "Apache-2.0",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=third-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=false"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "https://github.com/open-telemetry/opentelemetry-go-contrib"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/go.opentelemetry.io/contrib/instrumentation/google.golang.org/grpc/otelgrpc@v0.60.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-go.opentelemetry.io/otel-v1.35.0",
+      "name": "go.opentelemetry.io/otel",
+      "versionInfo": "v1.35.0",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "Apache-2.0",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=third-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=false"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "https://github.com/open-telemetry/opentelemetry-go"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/go.opentelemetry.io/otel@v1.35.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-go.opentelemetry.io/otel/exporters/otlp/otlptrace-v1.27.0",
+      "name": "go.opentelemetry.io/otel/exporters/otlp/otlptrace",
+      "versionInfo": "v1.27.0",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "Apache-2.0",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=third-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=false"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "https://github.com/open-telemetry/opentelemetry-go"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/go.opentelemetry.io/otel/exporters/otlp/otlptrace@v1.27.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracegrpc-v1.27.0",
+      "name": "go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracegrpc",
+      "versionInfo": "v1.27.0",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "Apache-2.0",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=third-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=false"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "https://github.com/open-telemetry/opentelemetry-go"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracegrpc@v1.27.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-go.opentelemetry.io/otel/metric-v1.35.0",
+      "name": "go.opentelemetry.io/otel/metric",
+      "versionInfo": "v1.35.0",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "Apache-2.0",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=third-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=false"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "https://github.com/open-telemetry/opentelemetry-go"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/go.opentelemetry.io/otel/metric@v1.35.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-go.opentelemetry.io/otel/sdk-v1.35.0",
+      "name": "go.opentelemetry.io/otel/sdk",
+      "versionInfo": "v1.35.0",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "Apache-2.0",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=third-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=false"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "https://github.com/open-telemetry/opentelemetry-go"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/go.opentelemetry.io/otel/sdk@v1.35.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-go.opentelemetry.io/otel/trace-v1.35.0",
+      "name": "go.opentelemetry.io/otel/trace",
+      "versionInfo": "v1.35.0",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "Apache-2.0",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=third-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=false"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "https://github.com/open-telemetry/opentelemetry-go"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/go.opentelemetry.io/otel/trace@v1.35.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-go.opentelemetry.io/proto/otlp-v1.3.1",
+      "name": "go.opentelemetry.io/proto/otlp",
+      "versionInfo": "v1.3.1",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "Apache-2.0",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=third-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=false"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/go.opentelemetry.io/proto/otlp@v1.3.1"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-go.uber.org/multierr-v1.11.0",
+      "name": "go.uber.org/multierr",
+      "versionInfo": "v1.11.0",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "MIT",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=third-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=false"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "https://github.com/uber-go/multierr"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/go.uber.org/multierr@v1.11.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-go.uber.org/zap-v1.27.0",
+      "name": "go.uber.org/zap",
+      "versionInfo": "v1.27.0",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "MIT",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=third-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=false"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "https://github.com/uber-go/zap"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/go.uber.org/zap@v1.27.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-golang.org/x/crypto-v0.43.0",
+      "name": "golang.org/x/crypto",
+      "versionInfo": "v0.43.0",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "BSD-3-Clause",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=third-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=false"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "https://cs.opensource.google/go/x/crypto"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/golang.org/x/crypto@v0.43.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-golang.org/x/exp-v0.0.0-20250408133849-7e4ce0ab07d0",
+      "name": "golang.org/x/exp",
+      "versionInfo": "v0.0.0-20250408133849-7e4ce0ab07d0",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "BSD-3-Clause",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=third-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=false"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "https://cs.opensource.google/go/x/exp"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/golang.org/x/exp@0.0.0-20250408133849-7e4ce0ab07d0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-golang.org/x/net-v0.46.0",
+      "name": "golang.org/x/net",
+      "versionInfo": "v0.46.0",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "BSD-3-Clause",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=third-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=false"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "https://cs.opensource.google/go/x/net"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/golang.org/x/net@v0.46.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-golang.org/x/sys-v0.37.0",
+      "name": "golang.org/x/sys",
+      "versionInfo": "v0.37.0",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "BSD-3-Clause",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=third-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=false"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "https://cs.opensource.google/go/x/sys"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/golang.org/x/sys@v0.37.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-golang.org/x/term-v0.36.0",
+      "name": "golang.org/x/term",
+      "versionInfo": "v0.36.0",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "BSD-3-Clause",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=third-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=false"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "https://cs.opensource.google/go/x/term"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/golang.org/x/term@v0.36.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-golang.org/x/text-v0.30.0",
+      "name": "golang.org/x/text",
+      "versionInfo": "v0.30.0",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "BSD-3-Clause",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=third-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=false"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "https://cs.opensource.google/go/x/text"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/golang.org/x/text@v0.30.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-golang.org/x/time-v0.11.0",
+      "name": "golang.org/x/time",
+      "versionInfo": "v0.11.0",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "BSD-3-Clause",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=third-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=false"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "https://cs.opensource.google/go/x/time"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/golang.org/x/time@v0.11.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-google.golang.org/genproto-v0.0.0-20250303144028-a0af3efb3deb",
+      "name": "google.golang.org/genproto",
+      "versionInfo": "v0.0.0-20250303144028-a0af3efb3deb",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "Apache-2.0",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=third-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=false"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "https://github.com/googleapis/go-genproto"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/google.golang.org/genproto@v0.0.0-20250303144028-a0af3efb3deb"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-google.golang.org/genproto/googleapis/api-v0.0.0-20250414145226-207652e42e2e",
+      "name": "google.golang.org/genproto/googleapis/api",
+      "versionInfo": "v0.0.0-20250414145226-207652e42e2e",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "Apache-2.0",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=third-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=false"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "https://github.com/googleapis/go-genproto"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/google.golang.org/genproto/googleapis/api@v0.0.0-20250414145226-207652e42e2e"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-google.golang.org/genproto/googleapis/rpc-v0.0.0-20250422160041-2d3770c4ea7f",
+      "name": "google.golang.org/genproto/googleapis/rpc",
+      "versionInfo": "v0.0.0-20250422160041-2d3770c4ea7f",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "Apache-2.0",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=third-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=false"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "https://github.com/googleapis/go-genproto"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/google.golang.org/genproto/googleapis/rpc@v0.0.0-20250422160041-2d3770c4ea7f"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-google.golang.org/grpc-v1.72.0",
+      "name": "google.golang.org/grpc",
+      "versionInfo": "v1.72.0",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "Apache-2.0",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=third-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=false"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "https://github.com/grpc/grpc-go"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/google.golang.org/grpc@v1.72.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-google.golang.org/protobuf-v1.36.6",
+      "name": "google.golang.org/protobuf",
+      "versionInfo": "v1.36.6",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "BSD-3-Clause",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=third-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=false"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "https://go.googlesource.com/protobuf"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/google.golang.org/protobuf@v1.36.6"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-gopkg.in/natefinch/lumberjack.v2-v2.2.1",
+      "name": "gopkg.in/natefinch/lumberjack.v2",
+      "versionInfo": "v2.2.1",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "MIT",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=third-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=false"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "https://github.com/natefinch/lumberjack"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/gopkg.in/natefinch/lumberjack.v2@v2.2.1"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-gopkg.in/yaml.v2-v2.4.0",
+      "name": "gopkg.in/yaml.v2",
+      "versionInfo": "v2.4.0",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "Apache-2.0",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=third-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=false"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "https://github.com/go-yaml/yaml"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/gopkg.in/yaml.v2@v2.4.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-sigs.k8s.io/yaml-v1.4.0",
+      "name": "sigs.k8s.io/yaml",
+      "versionInfo": "v1.4.0",
+      "description": "",
+      "filesAnalyzed": false,
+      "licenseDeclared": "MIT",
+      "annotations": [
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "origin=third-party"
+        },
+        {
+          "annotationType": "OTHER",
+          "annotationComment": "modifiedFromUpstream=false"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "source-url",
+          "referenceLocator": "https://github.com/kubernetes-sigs/yaml"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/sigs.k8s.io/yaml@v1.4.0"
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "spdxElementId": "SPDXRef-encrypted-boot-1.1.0-55",
+      "relatedSpdxElement": "SPDXRef-illumos-unspecified",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=direct-inclusion"
+    },
+    {
+      "spdxElementId": "SPDXRef-encrypted-boot-1.1.0-55",
+      "relatedSpdxElement": "SPDXRef-gcc-11.5.0-11.el9",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=build;integration=unspecified"
+    },
+    {
+      "spdxElementId": "SPDXRef-shieldadm-1.0.0-10.el9",
+      "relatedSpdxElement": "SPDXRef-go.racktop.io/bsr-UNKNOWN",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-golang-race-1.25.3-1.el9_7",
+      "relatedSpdxElement": "SPDXRef-golang-1.25.3-1.el9_7",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=build;integration=unspecified"
+    },
+    {
+      "spdxElementId": "SPDXRef-golang-1.25.3-1.el9_7",
+      "relatedSpdxElement": "SPDXRef-gcc-11.5.0-11.el9",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=build;integration=unspecified"
+    },
+    {
+      "spdxElementId": "SPDXRef-golang-1.25.3-1.el9_7",
+      "relatedSpdxElement": "SPDXRef-golang-src-1.25.3-1.el9_7",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=build;integration=unspecified"
+    },
+    {
+      "spdxElementId": "SPDXRef-golang-1.25.3-1.el9_7",
+      "relatedSpdxElement": "SPDXRef-openssl-devel-1:3.5.1-4.el9_7",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=build;integration=unspecified"
+    },
+    {
+      "spdxElementId": "SPDXRef-golang-bin-1.25.3-1.el9_7",
+      "relatedSpdxElement": "SPDXRef-gcc-11.5.0-11.el9",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=build;integration=unspecified"
+    },
+    {
+      "spdxElementId": "SPDXRef-golang-bin-1.25.3-1.el9_7",
+      "relatedSpdxElement": "SPDXRef-openssl-devel-1:3.5.1-4.el9_7",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=build;integration=unspecified"
+    },
+    {
+      "spdxElementId": "SPDXRef-golang-bin-1.25.3-1.el9_7",
+      "relatedSpdxElement": "SPDXRef-golang-1.25.3-1.el9_7",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=unspecified"
+    },
+    {
+      "spdxElementId": "SPDXRef-openssl-1:3.0.7-29.el9_4.2",
+      "relatedSpdxElement": "SPDXRef-coreutils-single-8.32-36.el9",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=build;integration=unspecified"
+    },
+    {
+      "spdxElementId": "SPDXRef-openssl-1:3.0.7-29.el9_4.2",
+      "relatedSpdxElement": "SPDXRef-coreutils-8.32-35.el9",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=unspecified"
+    },
+    {
+      "spdxElementId": "SPDXRef-openssl-devel-1:3.5.1-4.el9_7",
+      "relatedSpdxElement": "SPDXRef-openssl-libs-1:3.0.7-29.el9_4.2",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=build,runtime;integration=unspecified"
+    },
+    {
+      "spdxElementId": "SPDXRef-openssl-fips-provider-1:3.0.7-2.el9",
+      "relatedSpdxElement": "SPDXRef-coreutils-8.32-35.el9",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=unspecified"
+    },
+    {
+      "spdxElementId": "SPDXRef-openssl-fips-provider-1:3.0.7-2.el9",
+      "relatedSpdxElement": "SPDXRef-glibc-2.34-100.el9_4.12",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=dynamic"
+    },
+    {
+      "spdxElementId": "SPDXRef-illumos-unspecified",
+      "relatedSpdxElement": "SPDXRef-gcc-11.5.0-11.el9",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=build;integration=unspecified"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.racktop.io/bsr-UNKNOWN",
+      "relatedSpdxElement": "SPDXRef-github.com/BurntSushi/toml-v1.5.0",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.racktop.io/bsr-UNKNOWN",
+      "relatedSpdxElement": "SPDXRef-github.com/cespare/xxhash/v2-v2.3.0",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.racktop.io/bsr-UNKNOWN",
+      "relatedSpdxElement": "SPDXRef-github.com/diskfs/go-diskfs-v1.6.0",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.racktop.io/bsr-UNKNOWN",
+      "relatedSpdxElement": "SPDXRef-github.com/golang-jwt/jwt/v4-v4.5.2",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.racktop.io/bsr-UNKNOWN",
+      "relatedSpdxElement": "SPDXRef-github.com/golang/snappy-v1.0.0",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.racktop.io/bsr-UNKNOWN",
+      "relatedSpdxElement": "SPDXRef-github.com/gookit/color-v1.5.4",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.racktop.io/bsr-UNKNOWN",
+      "relatedSpdxElement": "SPDXRef-github.com/labstack/echo/v4-v4.13.4",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.racktop.io/bsr-UNKNOWN",
+      "relatedSpdxElement": "SPDXRef-github.com/labstack/gommon-v0.4.2",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.racktop.io/bsr-UNKNOWN",
+      "relatedSpdxElement": "SPDXRef-github.com/mattn/go-isatty-v0.0.20",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.racktop.io/bsr-UNKNOWN",
+      "relatedSpdxElement": "SPDXRef-github.com/mattn/go-sqlite3-v1.14.28",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.racktop.io/bsr-UNKNOWN",
+      "relatedSpdxElement": "SPDXRef-github.com/pierrec/lz4/v4-v4.1.22",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.racktop.io/bsr-UNKNOWN",
+      "relatedSpdxElement": "SPDXRef-github.com/racktopsystems/msgpack/v4-v4.3.13",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.racktop.io/bsr-UNKNOWN",
+      "relatedSpdxElement": "SPDXRef-github.com/rs/zerolog-v1.33.0",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.racktop.io/bsr-UNKNOWN",
+      "relatedSpdxElement": "SPDXRef-github.com/tidwall/gjson-v1.18.0",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.racktop.io/bsr-UNKNOWN",
+      "relatedSpdxElement": "SPDXRef-github.com/urfave/cli/v2-v2.27.6",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.racktop.io/bsr-UNKNOWN",
+      "relatedSpdxElement": "SPDXRef-go.etcd.io/etcd/api/v3-v3.5.12",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.racktop.io/bsr-UNKNOWN",
+      "relatedSpdxElement": "SPDXRef-go.etcd.io/etcd/client/pkg/v3-v3.5.12",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.racktop.io/bsr-UNKNOWN",
+      "relatedSpdxElement": "SPDXRef-go.etcd.io/etcd/client/v3-v3.5.12",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.racktop.io/bsr-UNKNOWN",
+      "relatedSpdxElement": "SPDXRef-go.etcd.io/etcd/server/v3-v3.5.12",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.racktop.io/bsr-UNKNOWN",
+      "relatedSpdxElement": "SPDXRef-go.nanomsg.org/mangos/v3-v3.4.2",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.racktop.io/bsr-UNKNOWN",
+      "relatedSpdxElement": "SPDXRef-go.uber.org/zap-v1.27.0",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.racktop.io/bsr-UNKNOWN",
+      "relatedSpdxElement": "SPDXRef-golang.org/x/exp-v0.0.0-20250408133849-7e4ce0ab07d0",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.racktop.io/bsr-UNKNOWN",
+      "relatedSpdxElement": "SPDXRef-golang.org/x/net-v0.46.0",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.racktop.io/bsr-UNKNOWN",
+      "relatedSpdxElement": "SPDXRef-golang.org/x/sys-v0.37.0",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.racktop.io/bsr-UNKNOWN",
+      "relatedSpdxElement": "SPDXRef-golang.org/x/term-v0.36.0",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.racktop.io/bsr-UNKNOWN",
+      "relatedSpdxElement": "SPDXRef-gopkg.in/yaml.v2-v2.4.0",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-github.com/cpuguy83/go-md2man/v2-v2.0.6",
+      "relatedSpdxElement": "SPDXRef-github.com/russross/blackfriday/v2-v2.1.0",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-github.com/diskfs/go-diskfs-v1.6.0",
+      "relatedSpdxElement": "SPDXRef-github.com/djherbis/times-v1.6.0",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-github.com/diskfs/go-diskfs-v1.6.0",
+      "relatedSpdxElement": "SPDXRef-github.com/elliotwutingfeng/asciiset-v0.0.0-20230602022725-51bbb787efab",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-github.com/diskfs/go-diskfs-v1.6.0",
+      "relatedSpdxElement": "SPDXRef-github.com/google/uuid-v1.6.0",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-github.com/diskfs/go-diskfs-v1.6.0",
+      "relatedSpdxElement": "SPDXRef-github.com/klauspost/compress-v1.18.0",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-github.com/diskfs/go-diskfs-v1.6.0",
+      "relatedSpdxElement": "SPDXRef-github.com/pierrec/lz4/v4-v4.1.22",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-github.com/diskfs/go-diskfs-v1.6.0",
+      "relatedSpdxElement": "SPDXRef-github.com/pkg/xattr-v0.4.12",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-github.com/diskfs/go-diskfs-v1.6.0",
+      "relatedSpdxElement": "SPDXRef-github.com/sirupsen/logrus-v1.9.4-0.20230606125235-dd1b4c2e81af",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-github.com/diskfs/go-diskfs-v1.6.0",
+      "relatedSpdxElement": "SPDXRef-github.com/ulikunitz/xz-v0.5.15",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-github.com/diskfs/go-diskfs-v1.6.0",
+      "relatedSpdxElement": "SPDXRef-golang.org/x/sys-v0.37.0",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-github.com/djherbis/times-v1.6.0",
+      "relatedSpdxElement": "SPDXRef-golang.org/x/sys-v0.37.0",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-github.com/go-logr/stdr-v1.2.2",
+      "relatedSpdxElement": "SPDXRef-github.com/go-logr/logr-v1.4.2",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-github.com/golang/protobuf-v1.5.4",
+      "relatedSpdxElement": "SPDXRef-google.golang.org/protobuf-v1.36.6",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-github.com/gookit/color-v1.5.4",
+      "relatedSpdxElement": "SPDXRef-github.com/xo/terminfo-v0.0.0-20220910002029-abceb7e1c41e",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-github.com/gorilla/websocket-v1.5.4-0.20250319132907-e064f32e3674",
+      "relatedSpdxElement": "SPDXRef-golang.org/x/net-v0.46.0",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-github.com/grpc-ecosystem/go-grpc-middleware-v1.3.0",
+      "relatedSpdxElement": "SPDXRef-google.golang.org/grpc-v1.72.0",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-github.com/grpc-ecosystem/go-grpc-prometheus-v1.2.0",
+      "relatedSpdxElement": "SPDXRef-github.com/prometheus/client_golang-v1.22.0",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-github.com/grpc-ecosystem/go-grpc-prometheus-v1.2.0",
+      "relatedSpdxElement": "SPDXRef-golang.org/x/net-v0.46.0",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-github.com/grpc-ecosystem/go-grpc-prometheus-v1.2.0",
+      "relatedSpdxElement": "SPDXRef-google.golang.org/grpc-v1.72.0",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-github.com/grpc-ecosystem/grpc-gateway-v1.16.0",
+      "relatedSpdxElement": "SPDXRef-github.com/golang/protobuf-v1.5.4",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-github.com/grpc-ecosystem/grpc-gateway-v1.16.0",
+      "relatedSpdxElement": "SPDXRef-google.golang.org/genproto-v0.0.0-20250303144028-a0af3efb3deb",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-github.com/grpc-ecosystem/grpc-gateway-v1.16.0",
+      "relatedSpdxElement": "SPDXRef-google.golang.org/genproto/googleapis/api-v0.0.0-20250414145226-207652e42e2e",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-github.com/grpc-ecosystem/grpc-gateway-v1.16.0",
+      "relatedSpdxElement": "SPDXRef-google.golang.org/grpc-v1.72.0",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-github.com/grpc-ecosystem/grpc-gateway/v2-v2.20.0",
+      "relatedSpdxElement": "SPDXRef-google.golang.org/genproto/googleapis/api-v0.0.0-20250414145226-207652e42e2e",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-github.com/grpc-ecosystem/grpc-gateway/v2-v2.20.0",
+      "relatedSpdxElement": "SPDXRef-google.golang.org/grpc-v1.72.0",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-github.com/grpc-ecosystem/grpc-gateway/v2-v2.20.0",
+      "relatedSpdxElement": "SPDXRef-google.golang.org/protobuf-v1.36.6",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-github.com/json-iterator/go-v1.1.12",
+      "relatedSpdxElement": "SPDXRef-github.com/modern-go/concurrent-v0.0.0-20180306012644-bacd9c7ef1dd",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-github.com/json-iterator/go-v1.1.12",
+      "relatedSpdxElement": "SPDXRef-github.com/modern-go/reflect2-v1.0.2",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-github.com/labstack/echo/v4-v4.13.4",
+      "relatedSpdxElement": "SPDXRef-github.com/labstack/gommon-v0.4.2",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-github.com/labstack/echo/v4-v4.13.4",
+      "relatedSpdxElement": "SPDXRef-github.com/valyala/fasttemplate-v1.2.2",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-github.com/labstack/echo/v4-v4.13.4",
+      "relatedSpdxElement": "SPDXRef-golang.org/x/crypto-v0.43.0",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-github.com/labstack/echo/v4-v4.13.4",
+      "relatedSpdxElement": "SPDXRef-golang.org/x/net-v0.46.0",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-github.com/labstack/echo/v4-v4.13.4",
+      "relatedSpdxElement": "SPDXRef-golang.org/x/time-v0.11.0",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-github.com/labstack/gommon-v0.4.2",
+      "relatedSpdxElement": "SPDXRef-github.com/mattn/go-colorable-v0.1.14",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-github.com/labstack/gommon-v0.4.2",
+      "relatedSpdxElement": "SPDXRef-github.com/mattn/go-isatty-v0.0.20",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-github.com/labstack/gommon-v0.4.2",
+      "relatedSpdxElement": "SPDXRef-github.com/valyala/fasttemplate-v1.2.2",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-github.com/mattn/go-colorable-v0.1.14",
+      "relatedSpdxElement": "SPDXRef-github.com/mattn/go-isatty-v0.0.20",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-github.com/mattn/go-isatty-v0.0.20",
+      "relatedSpdxElement": "SPDXRef-golang.org/x/sys-v0.37.0",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-github.com/pkg/xattr-v0.4.12",
+      "relatedSpdxElement": "SPDXRef-golang.org/x/sys-v0.37.0",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-github.com/prometheus/client_golang-v1.22.0",
+      "relatedSpdxElement": "SPDXRef-github.com/beorn7/perks-v1.0.1",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-github.com/prometheus/client_golang-v1.22.0",
+      "relatedSpdxElement": "SPDXRef-github.com/cespare/xxhash/v2-v2.3.0",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-github.com/prometheus/client_golang-v1.22.0",
+      "relatedSpdxElement": "SPDXRef-github.com/prometheus/client_model-v0.6.2",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-github.com/prometheus/client_golang-v1.22.0",
+      "relatedSpdxElement": "SPDXRef-github.com/prometheus/common-v0.63.0",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-github.com/prometheus/client_golang-v1.22.0",
+      "relatedSpdxElement": "SPDXRef-github.com/prometheus/procfs-v0.16.1",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-github.com/prometheus/client_golang-v1.22.0",
+      "relatedSpdxElement": "SPDXRef-google.golang.org/protobuf-v1.36.6",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-github.com/prometheus/client_model-v0.6.2",
+      "relatedSpdxElement": "SPDXRef-google.golang.org/protobuf-v1.36.6",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-github.com/prometheus/common-v0.63.0",
+      "relatedSpdxElement": "SPDXRef-github.com/munnerz/goautoneg-v0.0.0-20191010083416-a7dc8b61c822",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-github.com/prometheus/common-v0.63.0",
+      "relatedSpdxElement": "SPDXRef-github.com/prometheus/client_model-v0.6.2",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-github.com/prometheus/common-v0.63.0",
+      "relatedSpdxElement": "SPDXRef-google.golang.org/protobuf-v1.36.6",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-github.com/prometheus/procfs-v0.16.1",
+      "relatedSpdxElement": "SPDXRef-golang.org/x/sys-v0.37.0",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-github.com/racktopsystems/msgpack/v4-v4.3.13",
+      "relatedSpdxElement": "SPDXRef-github.com/vmihailenco/tagparser-v0.1.2",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-github.com/rs/zerolog-v1.33.0",
+      "relatedSpdxElement": "SPDXRef-github.com/mattn/go-colorable-v0.1.14",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-github.com/sirupsen/logrus-v1.9.4-0.20230606125235-dd1b4c2e81af",
+      "relatedSpdxElement": "SPDXRef-golang.org/x/sys-v0.37.0",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-github.com/soheilhy/cmux-v0.1.5",
+      "relatedSpdxElement": "SPDXRef-golang.org/x/net-v0.46.0",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-github.com/tidwall/gjson-v1.18.0",
+      "relatedSpdxElement": "SPDXRef-github.com/tidwall/match-v1.1.1",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-github.com/tidwall/gjson-v1.18.0",
+      "relatedSpdxElement": "SPDXRef-github.com/tidwall/pretty-v1.2.1",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-github.com/tmc/grpc-websocket-proxy-v0.0.0-20220101234140-673ab2c3ae75",
+      "relatedSpdxElement": "SPDXRef-github.com/gorilla/websocket-v1.5.4-0.20250319132907-e064f32e3674",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-github.com/tmc/grpc-websocket-proxy-v0.0.0-20220101234140-673ab2c3ae75",
+      "relatedSpdxElement": "SPDXRef-github.com/sirupsen/logrus-v1.9.4-0.20230606125235-dd1b4c2e81af",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-github.com/tmc/grpc-websocket-proxy-v0.0.0-20220101234140-673ab2c3ae75",
+      "relatedSpdxElement": "SPDXRef-golang.org/x/net-v0.46.0",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-github.com/urfave/cli/v2-v2.27.6",
+      "relatedSpdxElement": "SPDXRef-github.com/cpuguy83/go-md2man/v2-v2.0.6",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-github.com/urfave/cli/v2-v2.27.6",
+      "relatedSpdxElement": "SPDXRef-github.com/xrash/smetrics-v0.0.0-20240521201337-686a1a2994c1",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-github.com/valyala/fasttemplate-v1.2.2",
+      "relatedSpdxElement": "SPDXRef-github.com/valyala/bytebufferpool-v1.0.0",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.etcd.io/bbolt-v1.3.11",
+      "relatedSpdxElement": "SPDXRef-golang.org/x/sys-v0.37.0",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.etcd.io/etcd/api/v3-v3.5.12",
+      "relatedSpdxElement": "SPDXRef-github.com/coreos/go-semver-v0.3.1",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.etcd.io/etcd/api/v3-v3.5.12",
+      "relatedSpdxElement": "SPDXRef-github.com/gogo/protobuf-v1.3.2",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.etcd.io/etcd/api/v3-v3.5.12",
+      "relatedSpdxElement": "SPDXRef-github.com/golang/protobuf-v1.5.4",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.etcd.io/etcd/api/v3-v3.5.12",
+      "relatedSpdxElement": "SPDXRef-github.com/grpc-ecosystem/grpc-gateway-v1.16.0",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.etcd.io/etcd/api/v3-v3.5.12",
+      "relatedSpdxElement": "SPDXRef-google.golang.org/genproto/googleapis/api-v0.0.0-20250414145226-207652e42e2e",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.etcd.io/etcd/api/v3-v3.5.12",
+      "relatedSpdxElement": "SPDXRef-google.golang.org/grpc-v1.72.0",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.etcd.io/etcd/client/pkg/v3-v3.5.12",
+      "relatedSpdxElement": "SPDXRef-github.com/coreos/go-systemd/v22-v22.5.0",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.etcd.io/etcd/client/pkg/v3-v3.5.12",
+      "relatedSpdxElement": "SPDXRef-go.uber.org/zap-v1.27.0",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.etcd.io/etcd/client/pkg/v3-v3.5.12",
+      "relatedSpdxElement": "SPDXRef-golang.org/x/sys-v0.37.0",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.etcd.io/etcd/client/v2-v2.305.12",
+      "relatedSpdxElement": "SPDXRef-github.com/json-iterator/go-v1.1.12",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.etcd.io/etcd/client/v2-v2.305.12",
+      "relatedSpdxElement": "SPDXRef-github.com/modern-go/reflect2-v1.0.2",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.etcd.io/etcd/client/v2-v2.305.12",
+      "relatedSpdxElement": "SPDXRef-go.etcd.io/etcd/api/v3-v3.5.12",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.etcd.io/etcd/client/v2-v2.305.12",
+      "relatedSpdxElement": "SPDXRef-go.etcd.io/etcd/client/pkg/v3-v3.5.12",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.etcd.io/etcd/client/v3-v3.5.12",
+      "relatedSpdxElement": "SPDXRef-go.etcd.io/etcd/api/v3-v3.5.12",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.etcd.io/etcd/client/v3-v3.5.12",
+      "relatedSpdxElement": "SPDXRef-go.etcd.io/etcd/client/pkg/v3-v3.5.12",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.etcd.io/etcd/client/v3-v3.5.12",
+      "relatedSpdxElement": "SPDXRef-go.uber.org/zap-v1.27.0",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.etcd.io/etcd/client/v3-v3.5.12",
+      "relatedSpdxElement": "SPDXRef-google.golang.org/grpc-v1.72.0",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.etcd.io/etcd/pkg/v3-v3.5.12",
+      "relatedSpdxElement": "SPDXRef-github.com/spf13/pflag-v1.0.6",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.etcd.io/etcd/pkg/v3-v3.5.12",
+      "relatedSpdxElement": "SPDXRef-go.etcd.io/etcd/client/pkg/v3-v3.5.12",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.etcd.io/etcd/pkg/v3-v3.5.12",
+      "relatedSpdxElement": "SPDXRef-go.uber.org/zap-v1.27.0",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.etcd.io/etcd/raft/v3-v3.5.12",
+      "relatedSpdxElement": "SPDXRef-github.com/gogo/protobuf-v1.3.2",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.etcd.io/etcd/raft/v3-v3.5.12",
+      "relatedSpdxElement": "SPDXRef-github.com/golang/protobuf-v1.5.4",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.etcd.io/etcd/server/v3-v3.5.12",
+      "relatedSpdxElement": "SPDXRef-github.com/coreos/go-semver-v0.3.1",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.etcd.io/etcd/server/v3-v3.5.12",
+      "relatedSpdxElement": "SPDXRef-github.com/dustin/go-humanize-v1.0.1",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.etcd.io/etcd/server/v3-v3.5.12",
+      "relatedSpdxElement": "SPDXRef-github.com/gogo/protobuf-v1.3.2",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.etcd.io/etcd/server/v3-v3.5.12",
+      "relatedSpdxElement": "SPDXRef-github.com/golang-jwt/jwt/v4-v4.5.2",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.etcd.io/etcd/server/v3-v3.5.12",
+      "relatedSpdxElement": "SPDXRef-github.com/golang/protobuf-v1.5.4",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.etcd.io/etcd/server/v3-v3.5.12",
+      "relatedSpdxElement": "SPDXRef-github.com/google/btree-v1.1.3",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.etcd.io/etcd/server/v3-v3.5.12",
+      "relatedSpdxElement": "SPDXRef-github.com/grpc-ecosystem/go-grpc-middleware-v1.3.0",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.etcd.io/etcd/server/v3-v3.5.12",
+      "relatedSpdxElement": "SPDXRef-github.com/grpc-ecosystem/go-grpc-prometheus-v1.2.0",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.etcd.io/etcd/server/v3-v3.5.12",
+      "relatedSpdxElement": "SPDXRef-github.com/grpc-ecosystem/grpc-gateway-v1.16.0",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.etcd.io/etcd/server/v3-v3.5.12",
+      "relatedSpdxElement": "SPDXRef-github.com/jonboulle/clockwork-v0.2.2",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.etcd.io/etcd/server/v3-v3.5.12",
+      "relatedSpdxElement": "SPDXRef-github.com/prometheus/client_golang-v1.22.0",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.etcd.io/etcd/server/v3-v3.5.12",
+      "relatedSpdxElement": "SPDXRef-github.com/soheilhy/cmux-v0.1.5",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.etcd.io/etcd/server/v3-v3.5.12",
+      "relatedSpdxElement": "SPDXRef-github.com/tmc/grpc-websocket-proxy-v0.0.0-20220101234140-673ab2c3ae75",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.etcd.io/etcd/server/v3-v3.5.12",
+      "relatedSpdxElement": "SPDXRef-github.com/xiang90/probing-v0.0.0-20190116061207-43a291ad63a2",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.etcd.io/etcd/server/v3-v3.5.12",
+      "relatedSpdxElement": "SPDXRef-go.etcd.io/bbolt-v1.3.11",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.etcd.io/etcd/server/v3-v3.5.12",
+      "relatedSpdxElement": "SPDXRef-go.etcd.io/etcd/api/v3-v3.5.12",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.etcd.io/etcd/server/v3-v3.5.12",
+      "relatedSpdxElement": "SPDXRef-go.etcd.io/etcd/client/pkg/v3-v3.5.12",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.etcd.io/etcd/server/v3-v3.5.12",
+      "relatedSpdxElement": "SPDXRef-go.etcd.io/etcd/client/v2-v2.305.12",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.etcd.io/etcd/server/v3-v3.5.12",
+      "relatedSpdxElement": "SPDXRef-go.etcd.io/etcd/client/v3-v3.5.12",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.etcd.io/etcd/server/v3-v3.5.12",
+      "relatedSpdxElement": "SPDXRef-go.etcd.io/etcd/pkg/v3-v3.5.12",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.etcd.io/etcd/server/v3-v3.5.12",
+      "relatedSpdxElement": "SPDXRef-go.etcd.io/etcd/raft/v3-v3.5.12",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.etcd.io/etcd/server/v3-v3.5.12",
+      "relatedSpdxElement": "SPDXRef-go.opentelemetry.io/contrib/instrumentation/google.golang.org/grpc/otelgrpc-v0.60.0",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.etcd.io/etcd/server/v3-v3.5.12",
+      "relatedSpdxElement": "SPDXRef-go.opentelemetry.io/otel-v1.35.0",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.etcd.io/etcd/server/v3-v3.5.12",
+      "relatedSpdxElement": "SPDXRef-go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracegrpc-v1.27.0",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.etcd.io/etcd/server/v3-v3.5.12",
+      "relatedSpdxElement": "SPDXRef-go.opentelemetry.io/otel/sdk-v1.35.0",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.etcd.io/etcd/server/v3-v3.5.12",
+      "relatedSpdxElement": "SPDXRef-go.uber.org/multierr-v1.11.0",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.etcd.io/etcd/server/v3-v3.5.12",
+      "relatedSpdxElement": "SPDXRef-go.uber.org/zap-v1.27.0",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.etcd.io/etcd/server/v3-v3.5.12",
+      "relatedSpdxElement": "SPDXRef-golang.org/x/crypto-v0.43.0",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.etcd.io/etcd/server/v3-v3.5.12",
+      "relatedSpdxElement": "SPDXRef-golang.org/x/net-v0.46.0",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.etcd.io/etcd/server/v3-v3.5.12",
+      "relatedSpdxElement": "SPDXRef-golang.org/x/time-v0.11.0",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.etcd.io/etcd/server/v3-v3.5.12",
+      "relatedSpdxElement": "SPDXRef-google.golang.org/genproto/googleapis/api-v0.0.0-20250414145226-207652e42e2e",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.etcd.io/etcd/server/v3-v3.5.12",
+      "relatedSpdxElement": "SPDXRef-google.golang.org/grpc-v1.72.0",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.etcd.io/etcd/server/v3-v3.5.12",
+      "relatedSpdxElement": "SPDXRef-gopkg.in/natefinch/lumberjack.v2-v2.2.1",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.etcd.io/etcd/server/v3-v3.5.12",
+      "relatedSpdxElement": "SPDXRef-sigs.k8s.io/yaml-v1.4.0",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.nanomsg.org/mangos/v3-v3.4.2",
+      "relatedSpdxElement": "SPDXRef-github.com/gorilla/websocket-v1.5.4-0.20250319132907-e064f32e3674",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.opentelemetry.io/auto/sdk-v1.1.0",
+      "relatedSpdxElement": "SPDXRef-go.opentelemetry.io/otel-v1.35.0",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.opentelemetry.io/auto/sdk-v1.1.0",
+      "relatedSpdxElement": "SPDXRef-go.opentelemetry.io/otel/trace-v1.35.0",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.opentelemetry.io/contrib/instrumentation/google.golang.org/grpc/otelgrpc-v0.60.0",
+      "relatedSpdxElement": "SPDXRef-go.opentelemetry.io/otel-v1.35.0",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.opentelemetry.io/contrib/instrumentation/google.golang.org/grpc/otelgrpc-v0.60.0",
+      "relatedSpdxElement": "SPDXRef-go.opentelemetry.io/otel/metric-v1.35.0",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.opentelemetry.io/contrib/instrumentation/google.golang.org/grpc/otelgrpc-v0.60.0",
+      "relatedSpdxElement": "SPDXRef-go.opentelemetry.io/otel/trace-v1.35.0",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.opentelemetry.io/contrib/instrumentation/google.golang.org/grpc/otelgrpc-v0.60.0",
+      "relatedSpdxElement": "SPDXRef-google.golang.org/grpc-v1.72.0",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.opentelemetry.io/contrib/instrumentation/google.golang.org/grpc/otelgrpc-v0.60.0",
+      "relatedSpdxElement": "SPDXRef-google.golang.org/protobuf-v1.36.6",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.opentelemetry.io/otel-v1.35.0",
+      "relatedSpdxElement": "SPDXRef-github.com/go-logr/logr-v1.4.2",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.opentelemetry.io/otel-v1.35.0",
+      "relatedSpdxElement": "SPDXRef-github.com/go-logr/stdr-v1.2.2",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.opentelemetry.io/otel-v1.35.0",
+      "relatedSpdxElement": "SPDXRef-go.opentelemetry.io/auto/sdk-v1.1.0",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.opentelemetry.io/otel-v1.35.0",
+      "relatedSpdxElement": "SPDXRef-go.opentelemetry.io/otel/metric-v1.35.0",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.opentelemetry.io/otel-v1.35.0",
+      "relatedSpdxElement": "SPDXRef-go.opentelemetry.io/otel/trace-v1.35.0",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.opentelemetry.io/otel/exporters/otlp/otlptrace-v1.27.0",
+      "relatedSpdxElement": "SPDXRef-go.opentelemetry.io/otel-v1.35.0",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.opentelemetry.io/otel/exporters/otlp/otlptrace-v1.27.0",
+      "relatedSpdxElement": "SPDXRef-go.opentelemetry.io/otel/sdk-v1.35.0",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.opentelemetry.io/otel/exporters/otlp/otlptrace-v1.27.0",
+      "relatedSpdxElement": "SPDXRef-go.opentelemetry.io/otel/trace-v1.35.0",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.opentelemetry.io/otel/exporters/otlp/otlptrace-v1.27.0",
+      "relatedSpdxElement": "SPDXRef-go.opentelemetry.io/proto/otlp-v1.3.1",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracegrpc-v1.27.0",
+      "relatedSpdxElement": "SPDXRef-github.com/cenkalti/backoff/v4-v4.3.0",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracegrpc-v1.27.0",
+      "relatedSpdxElement": "SPDXRef-go.opentelemetry.io/otel-v1.35.0",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracegrpc-v1.27.0",
+      "relatedSpdxElement": "SPDXRef-go.opentelemetry.io/otel/exporters/otlp/otlptrace-v1.27.0",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracegrpc-v1.27.0",
+      "relatedSpdxElement": "SPDXRef-go.opentelemetry.io/proto/otlp-v1.3.1",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracegrpc-v1.27.0",
+      "relatedSpdxElement": "SPDXRef-google.golang.org/genproto/googleapis/rpc-v0.0.0-20250422160041-2d3770c4ea7f",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracegrpc-v1.27.0",
+      "relatedSpdxElement": "SPDXRef-google.golang.org/grpc-v1.72.0",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.opentelemetry.io/otel/metric-v1.35.0",
+      "relatedSpdxElement": "SPDXRef-go.opentelemetry.io/otel-v1.35.0",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.opentelemetry.io/otel/sdk-v1.35.0",
+      "relatedSpdxElement": "SPDXRef-github.com/google/uuid-v1.6.0",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.opentelemetry.io/otel/sdk-v1.35.0",
+      "relatedSpdxElement": "SPDXRef-go.opentelemetry.io/otel-v1.35.0",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.opentelemetry.io/otel/sdk-v1.35.0",
+      "relatedSpdxElement": "SPDXRef-go.opentelemetry.io/otel/trace-v1.35.0",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.opentelemetry.io/otel/sdk-v1.35.0",
+      "relatedSpdxElement": "SPDXRef-golang.org/x/sys-v0.37.0",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.opentelemetry.io/otel/trace-v1.35.0",
+      "relatedSpdxElement": "SPDXRef-go.opentelemetry.io/otel-v1.35.0",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.opentelemetry.io/proto/otlp-v1.3.1",
+      "relatedSpdxElement": "SPDXRef-github.com/grpc-ecosystem/grpc-gateway/v2-v2.20.0",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.opentelemetry.io/proto/otlp-v1.3.1",
+      "relatedSpdxElement": "SPDXRef-google.golang.org/grpc-v1.72.0",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.opentelemetry.io/proto/otlp-v1.3.1",
+      "relatedSpdxElement": "SPDXRef-google.golang.org/protobuf-v1.36.6",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-go.uber.org/zap-v1.27.0",
+      "relatedSpdxElement": "SPDXRef-go.uber.org/multierr-v1.11.0",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-golang.org/x/crypto-v0.43.0",
+      "relatedSpdxElement": "SPDXRef-golang.org/x/net-v0.46.0",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-golang.org/x/net-v0.46.0",
+      "relatedSpdxElement": "SPDXRef-golang.org/x/text-v0.30.0",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-golang.org/x/term-v0.36.0",
+      "relatedSpdxElement": "SPDXRef-golang.org/x/sys-v0.37.0",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-google.golang.org/genproto-v0.0.0-20250303144028-a0af3efb3deb",
+      "relatedSpdxElement": "SPDXRef-google.golang.org/protobuf-v1.36.6",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-google.golang.org/genproto/googleapis/api-v0.0.0-20250414145226-207652e42e2e",
+      "relatedSpdxElement": "SPDXRef-google.golang.org/protobuf-v1.36.6",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-google.golang.org/genproto/googleapis/rpc-v0.0.0-20250422160041-2d3770c4ea7f",
+      "relatedSpdxElement": "SPDXRef-google.golang.org/protobuf-v1.36.6",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-google.golang.org/grpc-v1.72.0",
+      "relatedSpdxElement": "SPDXRef-golang.org/x/net-v0.46.0",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-google.golang.org/grpc-v1.72.0",
+      "relatedSpdxElement": "SPDXRef-golang.org/x/sys-v0.37.0",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-google.golang.org/grpc-v1.72.0",
+      "relatedSpdxElement": "SPDXRef-google.golang.org/genproto/googleapis/rpc-v0.0.0-20250422160041-2d3770c4ea7f",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    },
+    {
+      "spdxElementId": "SPDXRef-google.golang.org/grpc-v1.72.0",
+      "relatedSpdxElement": "SPDXRef-google.golang.org/protobuf-v1.36.6",
+      "relationshipType": "DEPENDS_ON",
+      "comment": "roles=runtime;integration=static"
+    }
+  ]
+}
